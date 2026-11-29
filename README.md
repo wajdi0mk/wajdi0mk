@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Wajdi — Full-Stack & Mobile Software Engineer
 
-[![Location](https://img.shields.io/badge/Location-Medenine%2C%20Tunisia-E11D24?style=flat-square)](https://github.com/wajdi0mk)
+[![Location](https://img.shields.io/badge/Location-Tunis%2C%20Tunisia-E11D24?style=flat-square)](https://github.com/wajdi0mk)
 [![Status](https://img.shields.io/badge/Status-Open%20to%20Work%20%26%20Freelance-10B981?style=flat-square)](https://github.com/wajdi0mk)
 [![Focus](https://img.shields.io/badge/Focus-Mobile%20Apps%20%E2%80%A2%20Full--Stack%20Web%20%E2%80%A2%20Real--Time%20Systems-3B82F6?style=flat-square)](https://github.com/wajdi0mk)
 
