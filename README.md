@@ -1,85 +1,80 @@
-<h1 align="center">Hi 👋, I'm Wajdi Meknessi</h1>
-<h3 align="center">Full-Stack &amp; Mobile Developer From Tunis, Tunisia</h3>
+<h1 align="center">Hi, I'm Wajdi Meknessi</h1>
+<h3 align="center">Computer Science student, Tunisia</h3>
 
 <p align="center">
   <a href="https://github.com/wajdi0mk">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Final-year+Computer+Science+student;Mobile+%7C+Web+%7C+Backend;Looking+for+a+PFE+internship" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Final-year+Computer+Science+student;Mobile+%7C+Web+%7C+Backend;Seeking+an+end-of-studies+internship+from+January+2027" alt="Typing SVG" />
   </a>
 </p>
 
 <img align="right" alt="github" width="200" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wajdi0mk&label=Profile%20views&color=0e75b6&style=flat" alt="wajdi0mk" /> </p>
 
-- 🎓 I'm a **final-year Computer Science student (Licence Informatique, L3)** based in **Tunis, Tunisia**
+- I'm a **final-year Computer Science student at ISI Medenine**, based in **Tunis, Tunisia**.
 
-- 💼 I'm looking for an **end-of-studies internship (Stage PFE)** in **Full-Stack Web, Cross-Platform Mobile or Native Android**
+- I'm looking for an **end-of-studies internship (Stage PFE) starting January 2027**, in full-stack web, cross-platform mobile or native Android development.
 
-- 🌱 I’m currently learning **Kotlin Multiplatform**
+- Ask me about **React, Next.js, React Native / Expo, Kotlin, Supabase, TypeScript**.
 
-- 🤝 I’m looking for help with **Compose Multiplatform on iOS and KMP architecture best practices**
+- Reach me at **wajdimeknessi4@gmail.com**.
 
-- 💬 Ask me about **React, Next.js, React Native / Expo, Kotlin, Supabase, TypeScript**
-
-- 📫 How to reach me **wajdimeknessi4@gmail.com**
-
-- ⚡ Fun fact **I write poetry ✍️**
+- Fun fact: I write poetry.
 
 <br clear="right"/>
 
-<h3 align="left">🚀 Featured Projects</h3>
+<h3 align="left">Featured Projects</h3>
 
-Real client work (production code is private, the architecture and case studies are public) and academic projects (public code).
+Two larger projects I built on my own (source code private, architecture write-ups public), plus smaller learning and hackathon projects with public code.
 
-**Client projects**
+**Larger projects**
 
 <table>
 <tr>
 <td align="center" valign="top" width="50%">
-🏋️‍♂️<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/ProMax-GYM">Pro Max Gym</a></b><br/>
-<sub>Cross-platform fitness club app and real-time admin dashboard. Expo SDK, React Native, TypeScript, NativeWind, Zustand and Supabase (PostgreSQL, Realtime). Architecture and case study</sub>
+<sub>Independent MVP of a fitness club app: Expo / React Native, TypeScript and Supabase. A working MVP, not a shipped product. The source is private; the public repo has the architecture write-up.</sub>
 </td>
 <td align="center" valign="top" width="50%">
-📻<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/radio-medenine">Radio Médenine</a></b><br/>
-<sub>Native Arabic RTL Android app (Kotlin, Jetpack Compose) with a web editorial CMS and a TypeScript / PostgreSQL API for a regional radio station. Architecture and case study</sub>
+<sub>Self-initiated project for a local radio station, in progress: Vue 3 web app, Fastify and TypeScript API with SQLite, and a native Android app in Kotlin and Jetpack Compose. The source is private; the public repo has the architecture write-up.</sub>
 </td>
 </tr>
 </table>
 
-**Academic, hackathon &amp; open-source projects**
+**Learning, hackathon &amp; small projects**
 
 <table>
 <tr>
 <td align="center" valign="top" width="33%">
-🏠<br/>
-<b><a href="https://github.com/wajdi0mk/unirest-rental-app">UniRest</a></b><br/>
-<sub>Student housing and property rental discovery platform built with Next.js, React and Tailwind CSS</sub>
+<br/>
+<b><a href="https://github.com/wajdi0mk/unirest-rental-app">UniRent</a></b><br/>
+<sub>Early UI prototype of a student housing site (Next.js, React, Tailwind CSS): header, theme toggle and placeholder buttons only. The repository is named unirest-rental-app.</sub>
 </td>
 <td align="center" valign="top" width="33%">
-🎓<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/institut-management">Institut Management</a></b><br/>
-<sub>8-hour hackathon project: academic institute and student management with a Python (FastAPI) backend and a React dashboard</sub>
+<sub>8-hour hackathon prototype: FastAPI backend and React frontend for keyword-based CV screening and student CV and project submission.</sub>
 </td>
 <td align="center" valign="top" width="33%">
-🎬<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/MovieApp">MovieApp</a></b><br/>
-<sub>Movie discovery and watchlist single-page app built with React 19 and Vite</sub>
+<sub>React 19 and Vite app that lists popular movies from the TMDB API, searches by title and saves favorites in the browser.</sub>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
-🌦️<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/Mini-Web-Projects">Mini Web Projects</a></b><br/>
-<sub>Frontend apps in HTML, CSS and JavaScript, including a weather forecast app that consumes a live REST API</sub>
+<sub>Plain HTML, CSS and JavaScript. Currently one project: a weather app that uses the OpenWeather API.</sub>
 </td>
 <td align="center" valign="top" width="33%">
-📚<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk/Learning-Path">Learning Path</a></b><br/>
-<sub>Responsive web design foundations: semantic HTML5 and modern CSS3</sub>
+<sub>freeCodeCamp HTML and CSS practice projects: cafe menu, cat photo page, forms.</sub>
 </td>
 <td align="center" valign="middle" width="33%">
-🔎<br/>
+<br/>
 <b><a href="https://github.com/wajdi0mk?tab=repositories">All repositories</a></b><br/>
 <sub>Everything else lives here</sub>
 </td>
@@ -109,10 +104,8 @@ Real client work (production code is private, the architecture and case studies 
     <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
     <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
     <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/> </a>
-    <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
     <a href="https://supabase.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="supabase" width="40" height="40"/> </a>
     <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-    <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
 </p>
 
 <h3 align="left">GitHub Stats:</h3>
