@@ -49,7 +49,7 @@ Two larger projects (source code private, architecture write-ups public), plus s
 <td align="center" valign="top" width="33%">
 <br/>
 <b><a href="https://github.com/wajdi0mk/unirest-rental-app">UniRent</a></b><br/>
-<sub>Early UI prototype of a student housing site (Next.js, React, Tailwind CSS): header, theme toggle and placeholder buttons only. The repository is named unirest-rental-app.</sub>
+<sub>Personal MVP of a student housing web app (Next.js, React, MongoDB): listings filtered by city and maximum rent, user accounts, posting and deleting your own listings, and messages to owners. The repository is named unirest-rental-app.</sub>
 </td>
 <td align="center" valign="top" width="33%">
 <br/>
