@@ -23,7 +23,7 @@
 
 <h3 align="left">Featured Projects</h3>
 
-Two larger projects I built on my own (source code private, architecture write-ups public), plus smaller learning and hackathon projects with public code.
+Two larger projects (source code private, architecture write-ups public), plus smaller learning and hackathon projects with public code.
 
 **Larger projects**
 
@@ -37,7 +37,7 @@ Two larger projects I built on my own (source code private, architecture write-u
 <td align="center" valign="top" width="50%">
 <br/>
 <b><a href="https://github.com/wajdi0mk/radio-medenine">Radio Médenine</a></b><br/>
-<sub>Self-initiated project for a local radio station, in progress: Vue 3 web app, Fastify and TypeScript API with SQLite, and a native Android app in Kotlin and Jetpack Compose. The source is private; the public repo has the architecture write-up.</sub>
+<sub>Client project for a local radio station, paused at the client's request before completion: Vue 3 web app, Fastify and TypeScript API with SQLite, and a native Android app in Kotlin and Jetpack Compose. The source is private; the public repo has the architecture write-up.</sub>
 </td>
 </tr>
 </table>
